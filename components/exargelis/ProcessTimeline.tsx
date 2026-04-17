@@ -67,11 +67,11 @@ export function ProcessTimeline() {
       </div>
 
       {/* Sticky stack — full width, outside max-w container */}
-      <div className="relative flex w-full flex-col">
+      <div className="relative flex w-full flex-col border-t border-zinc-800">
         {STEPS.map((step, i) => (
           <div
             key={step.number}
-            className="sticky w-full border-t border-zinc-800 bg-[#050505]"
+            className="sticky w-full border-b border-zinc-800 bg-[#050505]"
             style={{ top: `${10 + i * 2}vh`, zIndex: 10 + i }}
           >
             <div className="mx-auto max-w-[1400px] px-6 md:px-10">
